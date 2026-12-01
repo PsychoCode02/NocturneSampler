@@ -54,6 +54,11 @@ mismo nombre terminado en `.credit.txt` (ej. `photo.credit.txt`).
 - Un instrumento a la vez, salida estéreo.
 - El proyecto guarda la ruta de la librería, no sus audios: no la muevas.
 
+## Licencia
+
+El código de Nocturne Sampler se distribuye bajo la [GNU AGPLv3](LICENSE).
+La librería de piano no está incluida y tiene su propia licencia.
+
 ## Licencia de JUCE
 
 JUCE se ofrece bajo AGPLv3 o licencia comercial. Revisa `JUCE/LICENSE.md` antes de distribuir la app.
